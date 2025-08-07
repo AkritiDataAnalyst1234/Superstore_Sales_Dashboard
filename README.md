@@ -2,7 +2,7 @@
 
 - Designed and developed an interactive Superstore Sales Dashboard using Power BI, visualizing key KPIs such as Sales, Profit, Quantity Sold, and Average Shipping Time.
 
-- Created dynamic slicers and filters for Region-wise performance tracking, enabling deeper drill-down analysis for business users.
+- Created dynamic slicers and filters for Region-wise performance tracking, enabling deeper drill-down analysis.
 
 - Built YoY trend analysis visuals for Monthly Sales and Profit, helping identify seasonal fluctuations and growth opportunities.
 
@@ -12,6 +12,6 @@
 
 - Implemented ship mode performance insights to track logistics efficiency and optimize delivery methods.
 
-- Ensured a visually appealing and user-friendly design with KPI cards and donut charts to improve dashboard readability for stakeholders.
+- Ensured a visually appealing and user-friendly design with KPI cards and donut charts to improve dashboard readability.
 
 - Enabled data-driven decision making by providing an all-in-one view of business performance, helping identify high-revenue products and underperforming segments.
